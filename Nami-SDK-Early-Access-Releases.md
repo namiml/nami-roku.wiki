@@ -1,4 +1,4 @@
-# Build 4 (June 23, 2023)
+# Build 5 (June 23, 2023)
 
 # Changelog
 
@@ -10,7 +10,7 @@
 - Implements API caching layer
 - General optimizations and enhancements
 
-# Build 3 (June 14, 2023)
+# Build 4 (June 14, 2023)
 
 # Changelog
 
@@ -18,6 +18,12 @@
 - Support for launch context
 - Implements paywall action handler callbacks
 
+# Build 3 (June 12, 2023)
+
+# Changelog
+
+## Bugfix
+- Fix missing logout definition
 
 # Build 2 (June 9, 2023)
 
@@ -26,7 +32,6 @@
 ## New Features
 - Support for campaign launch handler
 - Implements font manager for loading remote and local font resources
-
 
 # Build 1 (June 2, 2023)
 
