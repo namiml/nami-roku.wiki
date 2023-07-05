@@ -1,4 +1,14 @@
-# Build 5 (June 23, 2023)
+# Build 6 (Jul 5, 2023)
+
+# Changelog
+
+## New Features
+- Support Nami's paywall & transaction reporting APIs
+
+## Enhancements
+- General optimizations and enhancements
+
+# Build 5 (Jun 23, 2023)
 
 # Changelog
 
@@ -10,7 +20,7 @@
 - Implements API caching layer
 - General optimizations and enhancements
 
-# Build 4 (June 14, 2023)
+# Build 4 (Jun 14, 2023)
 
 # Changelog
 
@@ -18,14 +28,14 @@
 - Support for launch context
 - Implements paywall action handler callbacks
 
-# Build 3 (June 12, 2023)
+# Build 3 (Jun 12, 2023)
 
 # Changelog
 
 ## Bugfix
 - Fix missing logout definition
 
-# Build 2 (June 9, 2023)
+# Build 2 (Jun 9, 2023)
 
 # Changelog
 
@@ -33,7 +43,7 @@
 - Support for campaign launch handler
 - Implements font manager for loading remote and local font resources
 
-# Build 1 (June 2, 2023)
+# Build 1 (Jun 2, 2023)
 
 # Changelog
 
