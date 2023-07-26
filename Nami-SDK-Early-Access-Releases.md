@@ -1,3 +1,13 @@
+# Build 7 (July 25, 2023)
+
+# Changelog
+
+## Enhancements
+- Various internal improvements
+- Initial support for upcoming TV templates
+- Sample app improvements tabs added 
+- Added `isUseDummyProducts` in config of sdk for testing when no products available, etc.
+
 # Build 6 (Jul 5, 2023)
 
 # Changelog
