@@ -1,3 +1,14 @@
+# Build 8 (August 2, 2023)
+
+# Changelog
+
+## New Features
+- Support multi-page paywalls
+- Support anonymous mode
+
+## Enhancements
+- Various internal improvements
+
 # Build 7 (July 25, 2023)
 
 # Changelog
