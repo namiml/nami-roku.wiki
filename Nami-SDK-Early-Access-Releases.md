@@ -1,3 +1,10 @@
+# Build 9 (August 23, 2023)
+
+# Changelog
+
+## Enhancements
+- Various internal improvements
+
 # Build 8 (August 2, 2023)
 
 # Changelog
