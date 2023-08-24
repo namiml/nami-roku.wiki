@@ -1,3 +1,12 @@
+# Build 10 (August 24, 2023)
+
+# Changelog
+
+## Enhancements
+- Add `registerRestoreHandler`
+- Add example Roku payment flow for paywall-only customers.
+- Internal improvements
+
 # Build 9 (August 23, 2023)
 
 # Changelog
