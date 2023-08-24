@@ -3,6 +3,10 @@
 # Changelog
 
 ## Enhancements
+- Support for paywalls that support text and styling based upon product eligibility
+- Support for paywalls that detect currently purchased product
+- Advanced scrolling for templates that need it
+- Adds loading indicator on product buttons
 - Various internal improvements
 
 # Build 8 (August 2, 2023)
