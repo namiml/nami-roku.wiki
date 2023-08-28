@@ -1,3 +1,16 @@
+# Changelog
+
+# Build 11 (August 28, 2023)
+
+## Enhancements
+- Add PAGE_CHANGE events to paywall action handler
+- Remove `OnPaywallScreenDismissed`. Use `registerCloseHandler` on `namiPaywallManager`
+- Update sample app 
+
+## Bug Fixes
+- Resolve crash when trying to launch a campaign before SDK is ready
+- Fix to ensure SHOW_PAYWALL, CLOSE_PAYWALL events are firing
+
 # Build 10 (August 24, 2023)
 
 # Changelog
