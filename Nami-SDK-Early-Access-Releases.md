@@ -4,7 +4,7 @@
 
 ## Enhancements
 - Add PAGE_CHANGE events to paywall action handler
-- Remove `OnPaywallScreenDismissed`. Use `registerCloseHandler` on `namiPaywallManager`
+- Removed `OnPaywallScreenDismissed`. Use `registerCloseHandler` on `namiPaywallManager` to handle paywall close callbacks.
 - Update sample app 
 
 ## Bug Fixes
