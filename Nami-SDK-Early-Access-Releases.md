@@ -1,10 +1,20 @@
 # Changelog
 
+# Build 12 (September 1, 2023)
+
+## New Features
+- Add `registerAvailableCampaignsHandler` to `NamiCampaignManager`
+- Add `registerDeeplinkActionHandler` to `NamiPaywallManager`
+- Paywall template support for determining whether to disable a product button if it is a currently purchased plan
+
+## Bug Fixes
+- Fix issue with passing in product groups on certain templates
+
 # Build 11 (August 28, 2023)
 
 ## Enhancements
 - Add PAGE_CHANGE events to paywall action handler
-- Removed `OnPaywallScreenDismissed`. Use `registerCloseHandler` on `namiPaywallManager` to handle paywall close callbacks.
+- Removed `OnPaywallScreenDismissed`. Use `registerCloseHandler` on `NamiPaywallManager` to handle paywall close callbacks.
 - Update sample app 
 
 ## Bug Fixes
