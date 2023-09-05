@@ -2,14 +2,14 @@
 
 # 1.4 (September 5, 2023)
 
-## New Features
-- Add `registerAvailableCampaignsHandler` to `NamiCampaignManager`
-- Add `registerDeeplinkActionHandler` to `NamiPaywallManager`
-- Paywall template support for determining whether to disable a product button if it is a currently purchased plan
-
 ## Bug Fixes
-- Fix issue with passing in product groups on certain templates
+- Fix crash related to login 
+- Fix issue with sku text when introductory offers are present
+- Eliminate style Brightscript warning
 
+## Maintenance 
+- Add `NAMISDK` before all sdk log messages
+- Add additional type checking crash guarding
 
 # 1.3 (September 1, 2023)
 
