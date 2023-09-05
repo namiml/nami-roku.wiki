@@ -14,8 +14,8 @@
 
 ## Enhancements
 - Add PAGE_CHANGE events to paywall action handler
-- Removed `OnPaywallScreenDismissed`. Use `registerCloseHandler` on `NamiPaywallManager` to handle paywall close callbacks.
-- Update sample app 
+- Removed `OnPaywallScreenDismissed`. To dismiss, call `m.namiPaywallManager.callFunc("dismiss")`. Use `registerCloseHandler` on `NamiPaywallManager` to handle paywall close callbacks.
+- Updated the sample app  to demonstrate new dismiss behavior
 
 ## Bug Fixes
 - Resolve crash when trying to launch a campaign before SDK is ready
