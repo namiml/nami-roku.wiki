@@ -20,6 +20,10 @@
 ## Bug Fixes
 - Fix issue with passing in product groups on certain templates
 
+# 1.2 (August 29, 2023)
+
+- Internal release
+
 # 1.1 (August 28, 2023)
 
 ## Enhancements
