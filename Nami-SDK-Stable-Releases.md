@@ -30,4 +30,4 @@
 
 ## Bug Fixes
 - Resolve crash when trying to launch a campaign before SDK is ready
-- Fix to ensure SHOW_PAYWALL, CLOSE_PAYWALL events are firing
+- Fix to ensure `SHOW_PAYWALL`, `CLOSE_PAYWALL` events are firing
