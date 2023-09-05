@@ -14,9 +14,8 @@
 # 1.3 (September 1, 2023)
 
 ## New Features
-- Add `registerAvailableCampaignsHandler` to `NamiCampaignManager`
-- Add `registerDeeplinkActionHandler` to `NamiPaywallManager`
-- Paywall template support for determining whether to disable a product button if it is a currently purchased plan
+- Added `m.namiCampaignManager.callFunc("registerAvailableCampaignsHandler", m.top, "availableCampaignsHandlerCallback") to a callback when campaign data has been updated
+- Added `m.namiPaywallManager.callFunc("registerDeeplinkActionHandler", m.top)` to received deeplink action callbacks
 
 ## Bug Fixes
 - Fix issue with passing in product groups on certain templates
