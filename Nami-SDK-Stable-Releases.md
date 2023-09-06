@@ -1,6 +1,12 @@
 # Changelog
 
-# 1.4 (September 5, 2023)
+# 1.5 (Sep 6, 2023)
+
+## Bug Fixes
+- Crash fix for CustomerManager
+- Button center align issue
+
+# 1.4 (Sep 5, 2023)
 
 ## Bug Fixes
 - Fix crash related to login 
@@ -11,7 +17,7 @@
 - Add `NAMISDK` before all sdk log messages
 - Add additional type checking crash guarding
 
-# 1.3 (September 1, 2023)
+# 1.3 (Aug 1, 2023)
 
 ## New Features
 - Added `m.namiCampaignManager.callFunc("registerAvailableCampaignsHandler", m.top, "availableCampaignsHandlerCallback") to a callback when campaign data has been updated
@@ -20,11 +26,11 @@
 ## Bug Fixes
 - Fix issue with passing in product groups on certain templates
 
-# 1.2 (August 29, 2023)
+# 1.2 (Aug 29, 2023)
 
 - Internal release
 
-# 1.1 (August 28, 2023)
+# 1.1 (Aug 28, 2023)
 
 ## Enhancements
 - Add PAGE_CHANGE events to paywall action handler
