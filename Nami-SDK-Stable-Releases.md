@@ -1,5 +1,11 @@
 # Changelog
 
+# 1.6 (Sep 9, 2023)
+
+## Enhancement
+- In `paywallActionHandler` rename `name` to `campaignName` for clarity
+- In `paywallActionHandler` add `paywallName`
+
 # 1.5 (Sep 6, 2023)
 
 ## Bug Fixes
