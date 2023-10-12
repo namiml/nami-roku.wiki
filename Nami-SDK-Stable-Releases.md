@@ -1,5 +1,10 @@
 # Changelog
 
+# 1.7 (Oct 11, 2023)
+
+## Bug Fixes
+- Fix issue with conversion reporting
+
 # 1.6 (Sep 9, 2023)
 
 ## Enhancement
