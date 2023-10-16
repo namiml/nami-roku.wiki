@@ -1,5 +1,10 @@
 # Changelog
 
+# 2.0 (Oct 16, 2023)
+
+## New Features
+- Add Roku Pay IAP support for customers using Nami for purchase management
+
 # 1.7 (Oct 11, 2023)
 
 ## Bug Fixes
