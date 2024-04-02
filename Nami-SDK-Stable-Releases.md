@@ -1,5 +1,14 @@
 # Changelog
 
+# 2.1 (Apr 2, 2024)
+
+## Bug Fixes
+- NamiEntitlementManager: Fixed issue with function interface for `getAllNamiSkus` 
+
+## Enhancements
+- NamiEntitlementManager: add `registerActiveEntitlementsHandler` to receive updates when active entitlements change
+- Add Entitlements section to Demo app to demonstrate NamiEntitlementsManager functionality
+
 # 2.0 (Oct 16, 2023)
 
 ## New Features
