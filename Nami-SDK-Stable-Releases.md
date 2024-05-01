@@ -1,5 +1,13 @@
 # Changelog
 
+# 2.3 (May 1, 2024)
+
+## Bug Fixes
+- Crash fix for calling `dismiss` when paywall is already closed
+
+## Enhancements
+- Added missing paywall action events for PaywallActionHandler for purchase success, cancelled and failed.
+
 # 2.1 (Apr 2, 2024)
 
 ## Bug Fixes
