@@ -1,5 +1,14 @@
 # Changelog
 
+# 2.12.061820250 (Jun 18, 2025)
+
+## Bug Fixes
+- Fix an issue with initial config processing
+
+## New Features
+- Nami no-code creator screens support
+- Nami Grow support
+
 # 2.3 (May 1, 2024)
 
 ## Bug Fixes
