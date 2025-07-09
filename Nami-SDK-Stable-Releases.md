@@ -1,5 +1,12 @@
 # Changelog
 
+# 2.15.070920250 (Jul 9, 2025)
+
+## Enhancements
+
+- Support latest API spec
+- Support analytics improvements
+
 # 2.12.061820250 (Jun 18, 2025)
 
 ## Bug Fixes
