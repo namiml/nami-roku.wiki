@@ -4,7 +4,7 @@
 
 ## Enhancements
 
-- Support latest API spec
+- Support latest API spec for Nami flows
 - Support analytics improvements
 - Generate device id locally to improve first run
 
@@ -15,7 +15,7 @@
 
 ## New Features
 - Nami no-code creator screens support
-- Nami Grow support
+- Support for Nami Flow experiences
 
 # 2.3 (May 1, 2024)
 
