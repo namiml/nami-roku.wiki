@@ -6,6 +6,7 @@
 
 - Support latest API spec
 - Support analytics improvements
+- Generate device id locally to improve first run
 
 # 2.12.061820250 (Jun 18, 2025)
 
